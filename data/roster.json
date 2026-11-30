@@ -4095,8 +4095,8 @@
   "office": "Circuit Judge",
   "circuit": "North West",
   "appointed": "2007-02-16",
-  "listed": true,
-  "not_listed_since": "",
+  "listed": false,
+  "not_listed_since": "2026-11-30",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
