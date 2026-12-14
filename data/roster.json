@@ -680,6 +680,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "kings-bench-master-bartling",
+  "name": "King’s Bench Master Bartling",
+  "office": "High Court Master / Costs / ICC Judge",
+  "circuit": "",
+  "appointed": "2026-12-07",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/hc-masters-list/"
+ },
+ {
   "id": "le-bas",
   "name": "District Judge Le Bas",
   "office": "District Judge",
@@ -3048,6 +3058,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
+ },
+ {
+  "id": "kings-bench-master-daley",
+  "name": "King’s Bench Master Daley",
+  "office": "High Court Master / Costs / ICC Judge",
+  "circuit": "",
+  "appointed": "2026-12-07",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/hc-masters-list/"
  },
  {
   "id": "daniel",

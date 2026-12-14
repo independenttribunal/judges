@@ -1,14 +1,14 @@
 {
- "as_at": "2026-12-07",
- "office_holders_listed": 1391,
+ "as_at": "2026-12-14",
+ "office_holders_listed": 1393,
  "office_holders_left_list": 42,
  "court_judges_official": 3578,
- "ewca_crim_judgments": 7805,
+ "ewca_crim_judgments": 7818,
  "judgments_from": "2003-01-04",
- "judgments_to": "2026-12-03",
- "judgments_total": 7806,
+ "judgments_to": "2026-12-09",
+ "judgments_total": 7819,
  "citations": 14374,
- "judge_references_extracted": 6798,
+ "judge_references_extracted": 6809,
  "judge_references_verified": 0,
- "jcio_statements_archived": 323
+ "jcio_statements_archived": 324
 }
