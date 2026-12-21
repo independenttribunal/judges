@@ -190,6 +190,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "andrews",
+  "name": "Lady Justice Andrews DBE",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "mark-nicholas-andrews",
   "name": "District Judge Mark Nicholas Andrews",
   "office": "District Judge",
@@ -240,6 +250,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
  },
  {
+  "id": "arbuthnot",
+  "name": "Mrs Justice Arbuthnot DBE",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2021-02-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "archer",
   "name": "His Honour Judge Archer",
   "office": "Circuit Judge",
@@ -268,6 +288,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/hc-masters-list/"
+ },
+ {
+  "id": "arnold",
+  "name": "Lord Justice Arnold",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2019-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "arshad",
@@ -350,6 +380,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "asplin",
+  "name": "Lady Justice Asplin DBE",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "astbury",
   "name": "Her Honour Judge Astbury",
   "office": "Circuit Judge",
@@ -420,6 +460,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "bacon",
+  "name": "Mrs Justice Bacon DBE",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "baddeley",
   "name": "His Honour Judge Baddeley",
   "office": "Circuit Judge",
@@ -470,6 +520,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "baker-2",
+  "name": "Lord Justice Baker",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2018-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "mc-elizabeth-baker",
   "name": "District Judge (MC) Elizabeth Baker",
   "office": "District Judge (Magistrates' Courts)",
@@ -480,6 +540,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
  },
  {
+  "id": "andrew-baker",
+  "name": "Mr Justice Andrew Baker",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2016-11-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "elizabeth-baker",
   "name": "Her Honour Judge Elizabeth Baker",
   "office": "Circuit Judge",
@@ -488,6 +558,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "jeremy-baker",
+  "name": "Lord Justice Jeremy Baker",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2024-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "richard-baker",
@@ -800,6 +880,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "bean",
+  "name": "Lord Justice Bean",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2014-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "beard",
   "name": "His Honour Judge Beard",
   "office": "Circuit Judge",
@@ -918,6 +1008,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
+ },
+ {
+  "id": "bennathan",
+  "name": "Mr Justice Bennathan",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2022-01-11",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "bennett",
@@ -1068,6 +1168,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "birt",
+  "name": "Mr Justice Birt",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2025-10-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "bishop",
@@ -1300,6 +1410,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "bourne-2",
+  "name": "Mr Justice Bourne",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "bowen",
   "name": "Her Honour Judge Bowen",
   "office": "Circuit Judge",
@@ -1480,6 +1600,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/hc-masters-list/"
  },
  {
+  "id": "bright",
+  "name": "Mr Justice Bright",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2023-01-11",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "business-and-property-master-brightwell",
   "name": "Business and Property Master Brightwell",
   "office": "High Court Master / Costs / ICC Judge",
@@ -1628,6 +1758,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "brunner",
+  "name": "Mrs Justice Brunner",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2025-11-17",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "bryan",
+  "name": "Mr Justice Bryan",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "mc-bryan",
@@ -1850,6 +2000,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "butcher",
+  "name": "Lord Justice Butcher",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "mc-buttar",
   "name": "District Judge (MC) Buttar",
   "office": "District Judge (Magistrates' Courts)",
@@ -1918,6 +2078,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
+ },
+ {
+  "id": "calver",
+  "name": "Mr Justice Calver",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "deborah-campbell",
@@ -2130,6 +2300,26 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "cavanagh",
+  "name": "Mr Justice Cavanagh",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "cawson",
+  "name": "Mr Justice Cawson",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2025-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "chakravarty",
   "name": "District Judge Chakravarty",
   "office": "District Judge",
@@ -2148,6 +2338,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "chamberlain",
+  "name": "Mr Justice Chamberlain",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "chambers",
@@ -2240,6 +2440,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "cheema-grubb",
+  "name": "Mrs Justice Cheema-Grubb DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2015-11-25",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "child",
   "name": "District Judge Child",
   "office": "District Judge",
@@ -2268,6 +2478,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "choudhury",
+  "name": "Mr Justice Choudhury",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "chown",
@@ -2530,6 +2750,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "cockerill",
+  "name": "Lady Justice Cockerill",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2025-10-09",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "coe",
   "name": "Her Honour Judge Coe KC",
   "office": "Circuit Judge",
@@ -2650,6 +2880,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "constable",
+  "name": "Mr Justice Constable",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2023-03-13",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "cook",
   "name": "His Honour Judge Cook",
   "office": "Circuit Judge",
@@ -2730,6 +2970,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "coppel",
+  "name": "Mr Justice Coppel",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2026-01-12",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "corbett-jones",
   "name": "His Honour Judge Corbett-Jones",
   "office": "Circuit Judge",
@@ -2768,6 +3018,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "cotter",
+  "name": "Mr Justice Cotter",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2021-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "coulson",
+  "name": "Lord Justice Coulson",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2018-03-08",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "counsell",
@@ -3020,6 +3290,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "cusworth",
+  "name": "Mr Justice Cusworth",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2024-01-11",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "cuthbert",
   "name": "His Honour Judge Cuthbert",
   "office": "Circuit Judge",
@@ -3028,6 +3308,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "cutts",
+  "name": "Mrs Justice Cutts DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2018-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "kings-bench-master-dagnall",
@@ -3440,6 +3730,26 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "dias-2",
+  "name": "Mrs Justice Dias DBE",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2023-03-20",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
+  "id": "dexter-dias",
+  "name": "Mr Justice Dexter Dias",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2024-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "mc-dickens",
   "name": "District Judge (MC) Dickens",
   "office": "District Judge (Magistrates' Courts)",
@@ -3478,6 +3788,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "dingemans",
+  "name": "Lord Justice Dingemans",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2019-10-21",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "ditchfield",
@@ -3608,6 +3928,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "dove",
+  "name": "Lord Justice Dove",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2025-11-13",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "dow",
@@ -3790,6 +4120,26 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "eady",
+  "name": "Mrs Justice Eady DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "eardley",
+  "name": "Mr Justice Eardley",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "earl",
   "name": "His Honour Judge Earl",
   "office": "Circuit Judge",
@@ -3860,6 +4210,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "edis",
+  "name": "Lord Justice Edis",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2021-01-27",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "edmunds",
   "name": "His Honour Judge Edmunds KC",
   "office": "Circuit Judge",
@@ -3918,6 +4278,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "ellenbogen",
+  "name": "Mrs Justice Ellenbogen DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2020-11-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "ellery",
@@ -4120,6 +4490,26 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "ewins",
+  "name": "Mr Justice Ewins",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2026-10-19",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
+  "id": "eyre",
+  "name": "Mr Justice Eyre",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2021-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "ezzat",
   "name": "His Honour Judge Ezzat",
   "office": "Circuit Judge",
@@ -4160,6 +4550,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "falk-2",
+  "name": "Lady Justice Falk DBE",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2022-11-14",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "falvey",
   "name": "District Judge Falvey",
   "office": "District Judge",
@@ -4180,6 +4580,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "fancourt",
+  "name": "Lord Justice Fancourt",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "fanning",
   "name": "His Honour Judge Fanning",
   "office": "Circuit Judge",
@@ -4188,6 +4598,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "farbey",
+  "name": "Mrs Justice Farbey DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2018-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "fardy",
@@ -4320,6 +4740,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "julian-martin-flaux",
+  "name": "Sir Julian Martin Flaux",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "mc-fleck",
   "name": "District Judge (MC) Fleck",
   "office": "District Judge (Magistrates' Courts)",
@@ -4360,6 +4790,26 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
  },
  {
+  "id": "christopher-david-floyd",
+  "name": "Sir Christopher David Floyd",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
+  "id": "fordham",
+  "name": "Mr Justice Fordham",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2020-01-13",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "foss",
   "name": "District Judge Foss",
   "office": "District Judge",
@@ -4378,6 +4828,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "foster-2",
+  "name": "Mrs Justice Foster DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "fouracre",
@@ -4400,6 +4860,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "foxton",
+  "name": "Lord Justice Foxton",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2026-01-15",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "francis",
   "name": "Her Honour Judge Francis",
   "office": "Circuit Judge",
@@ -4420,6 +4890,26 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "fraser",
+  "name": "Lord Justice Fraser",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2023-12-15",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
+  "id": "clive-freedman",
+  "name": "Sir Clive Freedman",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "mc-fudge",
   "name": "District Judge (MC) Fudge",
   "office": "District Judge (Magistrates' Courts)",
@@ -4438,6 +4928,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "adrian-bruce-fulford",
+  "name": "Sir Adrian Bruce Fulford",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
  },
  {
   "id": "fuller",
@@ -4498,6 +4998,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "garnham",
+  "name": "Mr Justice Garnham",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2015-11-05",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "garrido",
+  "name": "Mr Justice Garrido",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2024-09-30",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
  },
  {
   "id": "geddes",
@@ -4870,6 +5390,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
  },
  {
+  "id": "goose",
+  "name": "Mr Justice Goose",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "mc-goozee",
   "name": "District Judge (MC) Goozee",
   "office": "District Judge (Magistrates' Courts)",
@@ -4940,6 +5470,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "james-richard-william-goss",
+  "name": "Sir James Richard William Goss",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "mc-gould",
   "name": "District Judge (MC) Gould",
   "office": "District Judge (Magistrates' Courts)",
@@ -4998,6 +5538,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "green",
+  "name": "Lord Justice Green",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2018-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
+  "id": "michael-green",
+  "name": "Mr Justice Michael Green",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2020-11-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "greenan",
@@ -5140,6 +5700,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "griffiths-2",
+  "name": "Mr Justice Griffiths",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "alison-clare-griffiths",
   "name": "District Judge Alison Clare Griffiths",
   "office": "District Judge",
@@ -5248,6 +5818,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "haddon-cave",
+  "name": "Lord Justice Haddon-Cave",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2018-10-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "hadley",
@@ -5460,6 +6040,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "harris-2",
+  "name": "Ms Justice Harris DBE",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2024-09-30",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "ian-harris",
   "name": "His Honour Judge Ian Harris",
   "office": "Circuit Judge",
@@ -5508,6 +6098,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "harrison-2",
+  "name": "Mr Justice Harrison",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2024-12-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
  },
  {
   "id": "carl-harrison",
@@ -5710,6 +6310,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "hayden",
+  "name": "Mr Justice Hayden",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2013-07-31",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "hayes",
   "name": "His Honour Judge Hayes KC",
   "office": "Circuit Judge",
@@ -5800,6 +6410,26 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "launcelot-dinadan-james-henderson",
+  "name": "Sir Launcelot Dinadan James Henderson",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
+  "id": "henke",
+  "name": "Ms Justice Henke DBE",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2023-09-29",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "henley",
   "name": "Her Honour Judge Henley",
   "office": "Circuit Judge",
@@ -5828,6 +6458,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "henshaw",
+  "name": "Mr Justice Henshaw",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2019-12-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "henson",
@@ -5970,6 +6610,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "hildyard",
+  "name": "Mr Justice Hildyard",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2011-10-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "hill",
   "name": "District Judge Hill",
   "office": "District Judge",
@@ -5980,6 +6630,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "hill-2",
+  "name": "Mrs Justice Hill DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2022-01-11",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "peregrine-hill",
   "name": "District Judge Peregrine Hill",
   "office": "District Judge",
@@ -5988,6 +6648,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "hilliard",
+  "name": "Mr Justice Hilliard",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-11-18",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "hillier",
@@ -6098,6 +6768,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
+ },
+ {
+  "id": "holgate",
+  "name": "Lord Justice Holgate",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2024-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "mc-holland",
@@ -6460,6 +7140,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "stephen-john-irwin",
+  "name": "Sir Stephen John Irwin",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "isles",
   "name": "District Judge Isles",
   "office": "District Judge",
@@ -6540,6 +7230,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "peter-jackson",
+  "name": "Lord Justice Peter Jackson",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "jacobs",
   "name": "His Honour Judge Jacobs",
   "office": "Circuit Judge",
@@ -6558,6 +7258,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "jacobs-3",
+  "name": "Mr Justice Jacobs",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2018-06-25",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "amy-jacobs",
@@ -6660,6 +7370,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "jay",
+  "name": "Mr Justice Jay",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2013-06-04",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "jefferies",
   "name": "His Honour Judge Jefferies KC",
   "office": "Circuit Judge",
@@ -6678,6 +7398,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "jefford",
+  "name": "Mrs Justice Jefford DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2016-10-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "jeffs",
@@ -6760,6 +7490,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "adam-johnson",
+  "name": "Mr Justice Adam Johnson",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "andrew-johnson",
   "name": "His Honour Judge Andrew Johnson",
   "office": "Circuit Judge",
@@ -6768,6 +7508,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "edwin-johnson",
+  "name": "Mr Justice Edwin Johnson",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2021-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "ross-johnson",
@@ -6930,6 +7680,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "judd",
+  "name": "Mrs Justice Judd DBE",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2019-09-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "kainth",
   "name": "His Honour Judge Kainth",
   "office": "Circuit Judge",
@@ -7030,6 +7790,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "keehan",
+  "name": "Mr Justice Keehan",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2013-05-14",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "keeley",
   "name": "His Honour Judge Keeley",
   "office": "Circuit Judge",
@@ -7128,6 +7898,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "timothy-kerr",
+  "name": "Sir Timothy Kerr",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
  },
  {
   "id": "kershaw",
@@ -7250,6 +8030,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "kimblin",
+  "name": "Mr Justice Kimblin",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2025-11-12",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "hannah-kinch",
   "name": "Her Honour Judge Hannah Kinch",
   "office": "Circuit Judge",
@@ -7258,6 +8048,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "king",
+  "name": "Lady Justice King DBE",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2014-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "mc-king",
@@ -7350,6 +8150,36 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "gwynneth-knowles",
+  "name": "Mrs Justice Gwynneth Knowles DBE",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
+  "id": "robin-knowles",
+  "name": "Mr Justice Robin Knowles",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2014-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
+  "id": "kolinsky",
+  "name": "Mr Justice Kolinsky",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "kube",
   "name": "District Judge Kube",
   "office": "District Judge",
@@ -7420,6 +8250,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "elisabeth-laing",
+  "name": "Lady Justice Elisabeth Laing DBE",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2020-10-28",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "laird",
   "name": "His Honour Judge Laird KC",
   "office": "Circuit Judge",
@@ -7470,6 +8310,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "lambert-2",
+  "name": "Mrs Justice Lambert DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2018-01-11",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "lampkin",
   "name": "District Judge Lampkin",
   "office": "District Judge",
@@ -7500,6 +8350,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "peter-richard-lane",
+  "name": "Sir Peter Richard Lane",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "lang",
   "name": "District Judge Lang",
   "office": "District Judge",
@@ -7518,6 +8378,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "lavender",
+  "name": "Mr Justice Lavender",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2016-10-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "law",
@@ -7628,6 +8498,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "leech-2",
+  "name": "Mr Justice Leech",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2021-11-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "leeming",
@@ -7750,6 +8630,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "lewis-2",
+  "name": "Lord Justice Lewis",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "anya-lewis",
   "name": "Her Honour Judge Anya Lewis KC",
   "office": "Circuit Judge",
@@ -7760,6 +8650,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "lewison",
+  "name": "Lord Justice Lewison",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2011-10-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "lickley",
   "name": "His Honour Judge Lickley KC",
   "office": "Circuit Judge",
@@ -7768,6 +8668,36 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "lickley-2",
+  "name": "Mr Justice Lickley",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "lieven",
+  "name": "Lady Justice Lieven DBE",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
+  "id": "linden",
+  "name": "Mr Justice Linden",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2020-01-13",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "lindsay",
@@ -8090,6 +9020,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "macdonald",
+  "name": "Mr Justice MacDonald",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2015-06-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "mack",
   "name": "District Judge Mack",
   "office": "District Judge",
@@ -8128,6 +9068,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "julia-wendy-macur",
+  "name": "Dame Julia Wendy Macur",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
  },
  {
   "id": "maddison",
@@ -8198,6 +9148,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "males",
+  "name": "Lord Justice Males",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2019-01-14",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "malik",
@@ -8278,6 +9238,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "mansfield-2",
+  "name": "Mr Justice Mansfield",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2025-11-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "mantle",
@@ -8490,6 +9460,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "may",
+  "name": "Lady Justice May",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2025-11-13",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "maylin",
   "name": "Her Honour Judge Maylin",
   "office": "Circuit Judge",
@@ -8610,6 +9590,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "mcgowan",
+  "name": "Mrs Justice McGowan DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2014-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "mcgregor",
   "name": "District Judge McGregor",
   "office": "District Judge",
@@ -8638,6 +9628,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
+ },
+ {
+  "id": "mckendrick",
+  "name": "Mr Justice McKendrick",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2025-03-10",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
  },
  {
   "id": "mckeown",
@@ -8720,6 +9720,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/hc-masters-list/"
  },
  {
+  "id": "meade",
+  "name": "Lord Justice Meade",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "medland",
   "name": "His Honour Judge Medland KC",
   "office": "Circuit Judge",
@@ -8758,6 +9768,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
+ },
+ {
+  "id": "mellor",
+  "name": "Mr Justice Mellor",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2021-02-08",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "melville",
@@ -8848,6 +9868,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "miles-2",
+  "name": "Lord Justice Miles",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2025-10-07",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "milivojevic",
@@ -9050,6 +10080,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "moody",
+  "name": "Mr Justice Moody",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2026-01-29",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "mooncey",
   "name": "His Honour Judge Mooncey",
   "office": "Circuit Judge",
@@ -9140,6 +10180,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "morgan",
+  "name": "Mrs Justice Morgan DBE",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2022-01-11",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "christopher-john-morgan",
   "name": "His Honour Judge Christopher John Morgan",
   "office": "Circuit Judge",
@@ -9150,6 +10200,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "paul-hyacinth-morgan",
+  "name": "Sir Paul Hyacinth Morgan",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "morris",
   "name": "District Judge Morris",
   "office": "District Judge",
@@ -9158,6 +10218,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "morris-2",
+  "name": "Mr Justice Morris",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2016-10-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "angela-jane-morris",
@@ -9220,6 +10290,26 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "mould",
+  "name": "Mr Justice Mould",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2024-02-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "jane-clare-moulder",
+  "name": "Dame Jane Clare Moulder",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "william-howard-mousley",
   "name": "His Honour Judge William Howard Mousley KC",
   "office": "Circuit Judge",
@@ -9228,6 +10318,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "moylan",
+  "name": "Lord Justice Moylan",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2017-03-29",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "mukherjee",
@@ -9360,6 +10460,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "murray-3",
+  "name": "Mr Justice Murray",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2018-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "harvey-murray",
   "name": "His Honour Judge Harvey Murray",
   "office": "Circuit Judge",
@@ -9480,6 +10590,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "newey",
+  "name": "Lord Justice Newey",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "newman",
   "name": "District Judge Newman",
   "office": "District Judge",
@@ -9540,6 +10660,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "nicklin",
+  "name": "Mr Justice Nicklin",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "nickols",
   "name": "District Judge Nickols",
   "office": "District Judge",
@@ -9590,6 +10720,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "norton",
+  "name": "Ms Justice Norton DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2025-10-06",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "nott",
   "name": "Her Honour Judge Nott",
   "office": "Circuit Judge",
@@ -9600,6 +10740,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "nugee",
+  "name": "Lord Justice Nugee",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "nutley",
   "name": "District Judge Nutley",
   "office": "District Judge",
@@ -9608,6 +10758,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "obi",
+  "name": "Ms Justice Obi DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2025-10-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "obodai",
@@ -9778,6 +10938,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "ofarrell",
+  "name": "Mrs Justice O’Farrell DBE",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2016-10-03",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "ohagan",
@@ -10050,6 +11220,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "peel",
+  "name": "Mr Justice Peel",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2020-10-06",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
   "id": "anesh-pema",
   "name": "His Honour Judge Anesh Pema",
   "office": "Circuit Judge",
@@ -10078,6 +11258,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "pepperall",
+  "name": "Mr Justice Pepperall",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2018-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "perrins",
@@ -10180,6 +11370,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "stephen-phillips",
+  "name": "Lord Justice Stephen Phillips",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2020-01-13",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "terence-peter-phillips",
   "name": "District Judge Terence Peter Phillips",
   "office": "District Judge",
@@ -10198,6 +11398,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "picken-2",
+  "name": "Mr Justice Picken",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2015-06-08",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "pickering",
@@ -10318,6 +11528,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "poole",
+  "name": "Mr Justice Poole",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
+  "id": "popplewell",
+  "name": "Lord Justice Popplewell",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2019-10-19",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "porter-bryant",
@@ -10650,6 +11880,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
  },
  {
+  "id": "rajah",
+  "name": "Mr Justice Rajah",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2023-04-18",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "ralton",
   "name": "His Honour Judge Ralton",
   "office": "Circuit Judge",
@@ -10930,6 +12170,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "collins-rice",
+  "name": "Mrs Justice Collins Rice DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "richards",
   "name": "District Judge Richards",
   "office": "District Judge",
@@ -10938,6 +12188,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "richards-2",
+  "name": "Mr Justice Richards",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2023-01-11",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "catherine-mary-richards",
@@ -11068,6 +12328,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "ritchie",
+  "name": "Mr Justice Ritchie",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2021-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "roberts",
@@ -11280,6 +12550,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "peter-roth",
+  "name": "Sir Peter Roth",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "rothwell",
   "name": "Her Honour Judge Rothwell",
   "office": "Circuit Judge",
@@ -11380,6 +12660,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "rushton",
+  "name": "Mrs Justice Rushton DBE",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "russ",
   "name": "District Judge Russ",
   "office": "District Judge",
@@ -11468,6 +12758,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "saini",
+  "name": "Mr Justice Saini",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "salmon",
@@ -11840,6 +13140,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
  },
  {
+  "id": "victoria-madeleine-sharp",
+  "name": "Dame Victoria Madeleine Sharp",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "sharpe",
   "name": "His Honour Judge Sharpe",
   "office": "Circuit Judge",
@@ -11878,6 +13188,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "sheldon",
+  "name": "Mr Justice Sheldon",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2024-02-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "shelton",
@@ -12058,6 +13378,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "singh-2",
+  "name": "Lord Justice Singh",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "gurdial-singh",
@@ -12250,6 +13580,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "joanna-smith",
+  "name": "Mrs Justice Joanna Smith DBE",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2021-01-11",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "julian-william-smith",
   "name": "His Honour Judge Julian William Smith",
   "office": "Circuit Judge",
@@ -12258,6 +13598,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "marcus-smith",
+  "name": "Mr Justice Marcus Smith",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2017-01-12",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "nicola-jane-smith",
@@ -12278,6 +13628,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "richard-smith",
+  "name": "Mr Justice Richard Smith",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2023-02-20",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "sarah-naomi-smith",
@@ -12340,6 +13700,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "michael-alexander-soole",
+  "name": "Sir Michael Alexander Soole",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "district-judge-southgate",
   "name": "District judge Southgate",
   "office": "District Judge",
@@ -12388,6 +13758,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "martin-spencer",
+  "name": "Mr Justice Martin Spencer",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "robin-godfrey-spencer",
+  "name": "Sir Robin Godfrey Spencer",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
  },
  {
   "id": "spinks",
@@ -12450,6 +13840,36 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "squires",
+  "name": "Mr Justice Squires",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "stacey",
+  "name": "Mrs Justice Stacey DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "stanley",
+  "name": "Mr Justice Stanley",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "staves",
   "name": "District Judge Staves",
   "office": "District Judge",
@@ -12508,6 +13928,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "stephen-paul-stewart",
+  "name": "Sir Stephen Paul Stewart",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
+  "id": "steyn",
+  "name": "Mrs Justice Steyn DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "jonathan-paul-stone",
@@ -12590,6 +14030,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "stuart-smith",
+  "name": "Lord Justice Stuart-Smith",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "stubbs",
   "name": "His Honour Judge Stubbs KC",
   "office": "Circuit Judge",
@@ -12648,6 +14098,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "sweeting",
+  "name": "Mr Justice Sweeting",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2022-01-11",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
+  "id": "swift",
+  "name": "Mr Justice Swift",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2018-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "swinnerton",
@@ -12758,6 +14228,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "tappin",
+  "name": "Mr Justice Tappin",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "taskeen",
@@ -12890,6 +14370,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "nigel-john-martin-teare",
+  "name": "Sir Nigel John Martin Teare",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
+ },
+ {
   "id": "mc-tempia",
   "name": "District Judge (MC) Tempia",
   "office": "District Judge (Magistrates' Courts)",
@@ -12928,6 +14418,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "theis",
+  "name": "Mrs Justice Theis DBE",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2010-11-15",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
+  "id": "thirlwall",
+  "name": "Lady Justice Thirlwall DBE",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2017-02-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "thistle",
@@ -13020,6 +14530,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "thompsell",
+  "name": "Mr Justice Thompsell",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2024-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "mc-thompson",
   "name": "District Judge (MC) Thompson",
   "office": "District Judge (Magistrates' Courts)",
@@ -13080,6 +14600,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/hc-masters-list/"
  },
  {
+  "id": "thornton",
+  "name": "Mrs Justice Thornton DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-02-25",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "tindal",
   "name": "His Honour Judge Tindal",
   "office": "Circuit Judge",
@@ -13088,6 +14618,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "tipples",
+  "name": "Mrs Justice Tipples DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2019-12-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "todd",
@@ -13190,6 +14730,26 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "trowell",
+  "name": "Mr Justice Trowell",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2024-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
+  "id": "trower",
+  "name": "Mr Justice Trower",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2019-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "trowler",
   "name": "Her Honour Judge Trowler KC",
   "office": "Circuit Judge",
@@ -13260,6 +14820,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "turner",
+  "name": "Mr Justice Turner",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2013-01-28",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
+ },
+ {
   "id": "mathew-turner",
   "name": "His Honour Judge Mathew Turner",
   "office": "Circuit Judge",
@@ -13278,6 +14848,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
+ },
+ {
+  "id": "twigger",
+  "name": "Mr Justice Twigger",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2026-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
  },
  {
   "id": "tyler",
@@ -13308,6 +14888,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "nicholas-edward-underhill",
+  "name": "Sir Nicholas Edward Underhill",
+  "office": "Retired senior judge (sitting)",
+  "circuit": "",
+  "appointed": "",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/retired-senior-judiciary-under-75/"
  },
  {
   "id": "unsworth",
@@ -13460,6 +15050,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
  },
  {
+  "id": "waksman",
+  "name": "Mr Justice Waksman",
+  "office": "High Court Judge (Chancery)",
+  "circuit": "",
+  "appointed": "2018-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/chancery-division-judges/"
+ },
+ {
   "id": "walden-smith",
   "name": "Her Honour Judge Walden-Smith",
   "office": "Circuit Judge",
@@ -13528,6 +15128,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
+ },
+ {
+  "id": "wall-3",
+  "name": "Mr Justice Wall",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2020-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "mc-walsh",
@@ -13850,6 +15460,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/district-judge-list/"
  },
  {
+  "id": "whipple",
+  "name": "Lady Justice Whipple DBE",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2021-11-15",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "whitehouse",
   "name": "Her Honour Judge Whitehouse KC",
   "office": "Circuit Judge",
@@ -14008,6 +15628,26 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
+ },
+ {
+  "id": "david-williams-2",
+  "name": "Mr Justice David Williams",
+  "office": "High Court Judge (Family)",
+  "circuit": "",
+  "appointed": "2017-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/high-court-family-judges/"
+ },
+ {
+  "id": "heather-williams",
+  "name": "Mrs Justice Heather Williams DBE",
+  "office": "High Court Judge (KBD)",
+  "circuit": "",
+  "appointed": "2021-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/senior-judiciary-list/kings-bench-division-judges/"
  },
  {
   "id": "julia-williams",
@@ -14310,6 +15950,16 @@
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/circuit-judge-list/"
  },
  {
+  "id": "yip",
+  "name": "Lady Justice Yip",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2025-10-02",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
+ },
+ {
   "id": "mc-young",
   "name": "District Judge (MC) Young",
   "office": "District Judge (Magistrates' Courts)",
@@ -14318,6 +15968,16 @@
   "listed": true,
   "not_listed_since": "",
   "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/list-of-members-of-the-judiciary/dj-mags-ct-list/"
+ },
+ {
+  "id": "zacaroli",
+  "name": "Lord Justice Zacaroli",
+  "office": "Lord/Lady Justice of Appeal",
+  "circuit": "",
+  "appointed": "2024-10-01",
+  "listed": true,
+  "not_listed_since": "",
+  "source": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/senior-judiciary-list/lord-and-lady-justices-of-appeal/"
  },
  {
   "id": "mc-zani",

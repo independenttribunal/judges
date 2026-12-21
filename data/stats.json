@@ -1,7 +1,7 @@
 {
- "as_at": "2026-12-14",
- "office_holders_listed": 1393,
- "office_holders_left_list": 42,
+ "as_at": "2026-12-21",
+ "office_holders_listed": 1560,
+ "office_holders_left_list": 41,
  "court_judges_official": 3578,
  "ewca_crim_judgments": 7818,
  "judgments_from": "2003-01-04",
@@ -10,5 +10,5 @@
  "citations": 14374,
  "judge_references_extracted": 6809,
  "judge_references_verified": 0,
- "jcio_statements_archived": 324
+ "jcio_statements_archived": 325
 }
